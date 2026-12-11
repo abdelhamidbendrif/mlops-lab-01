@@ -242,8 +242,8 @@ def main() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     df_clean.to_csv(PROCESSED_PATH, index=False)
 
-
     print(f"[OK] Fichier prétraité généré : {PROCESSED_PATH}")
+    print("[DVC] Incremental prepare rerun confirmed.")
 
 
 
