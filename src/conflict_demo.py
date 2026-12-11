@@ -1,1 +1,1 @@
-message = "prepared by feature A"
+message = "prepared by feature A and feature B"
