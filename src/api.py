@@ -204,6 +204,14 @@ def log_prediction(payload: dict[str, Any]) -> None:
 # ---------------------------------------------------------------------------
 
 
+@app.get("/")
+def api_info() -> dict[str, str]:
+    return {
+        "service": "churn-prediction-api",
+        "health": "/health",
+        "prediction": "/predict",
+    }
+
 
 @app.get("/health")
 def health() -> dict[str, Any]:
