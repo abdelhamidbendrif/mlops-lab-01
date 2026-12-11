@@ -1,1 +1,1 @@
-message = "base"
+message = "prepared by feature B"
